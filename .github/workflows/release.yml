@@ -56,6 +56,7 @@ jobs:
           private-key: ${{ secrets.TAP_BUMP_APP_PRIVATE_KEY }}
           owner: danfry1
           repositories: scoop-bucket
+          permission-contents: write
 
       - uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
         with:
@@ -97,6 +98,8 @@ jobs:
           private-key: ${{ secrets.TAP_BUMP_APP_PRIVATE_KEY }}
           owner: danfry1
           repositories: homebrew-tap
+          permission-contents: write
+          permission-pull-requests: write
 
       - name: Check out the tap
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
