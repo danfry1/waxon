@@ -28,7 +28,7 @@
 
           # Hash of the Go module dependencies. When go.mod/go.sum change,
           # set this to "" and copy the hash nix prints.
-          vendorHash = "sha256-G36QLiEekKccbL33XwKbjpVOavp0e4NvRitcQ+ZxsG4=";
+          vendorHash = "sha256-hjd5qbcrj3o/NMrfT1wybMJuX5bqdr/s1C7h64P3Jrk=";
 
           ldflags = [
             "-s"
